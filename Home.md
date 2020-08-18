@@ -2,7 +2,7 @@
 
 1) OS and command line familiarity
 
-2) Programming level 1
+2) [Programming 1](https://github.com/bilalbash/wiki/wiki/02-Programming-1)
 
 3) Programming level 2
 
