@@ -1,8 +1,8 @@
 this section will cover the following information:
 
-* 01.01 learn typing
+* [01.01 learn typing](https://github.com/bilalbash/wiki/wiki/01.01-learn-typing)
 
-* 01.02 command line interface
+* [01.02 command line interface](https://github.com/bilalbash/wiki/wiki/01.02-command-line-interface)
 
 * 01.03 git
 
