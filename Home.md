@@ -20,8 +20,12 @@
 <details>
   <summary>Click to expand!</summary>
 
-  ###
-  * test 1
+  ### this will cover the following languages:
+  * 2.1 ruby
+  * 2.2 javascript
+  * 2.3 html
+  * 2.4 css
+  * 2.5 elixir
   * <details>
       <summary>sub</summary>
 
