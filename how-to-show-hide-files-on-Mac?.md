@@ -21,7 +21,7 @@ Press return
 
 3) Hold the `Option/alt` key, then right click on the Finder icon in the dock and click Relaunch.
 
-![Mac OS finder icon](https://ianlunn.co.uk/static/8548ecfc9fbc77be360c33453cd9526b/e91cc/Screen-Shot-2014-01-06-at-15.34.53.png)
+![Mac OS finder icon](https://raw.githubusercontent.com/bilalbash/wiki/master/images/Screenshot%202020-08-19%20at%2010.33.33%20AM.png)
 
 This will show all hidden files.
 
