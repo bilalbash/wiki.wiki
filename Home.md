@@ -5,7 +5,7 @@
   <summary>Click to expand!</summary>
 
   ###
-  * [1.1 learn typing](https://github.com/bilalbash/wiki/wiki/01.01-learn-typing)
+  * [1.1 learn typing](https://github.com/bilalbash/wiki/wiki/1.1-learn-typing)
   * [1.2 command line interface](https://github.com/bilalbash/wiki/wiki/01.02-command-line-interface)
   * 1.3 git
   * 1.4 general information
