@@ -1,6 +1,6 @@
 8 Tiers/layers of developing web applications that are production ready:
 
-1) OS and command line familiarity
+1) [OS and command line familiarity](https://github.com/bilalbash/wiki/wiki/01-OS-and-command-line-familiarity) 
 
 2) [Programming 1](https://github.com/bilalbash/wiki/wiki/02-Programming-1)
 
