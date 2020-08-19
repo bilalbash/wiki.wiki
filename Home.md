@@ -1,34 +1,136 @@
-8 Tiers/layers of developing web applications that are production ready:
+8 Tiers/layers of developing web applications:
 
-1) [OS and command line familiarity](https://github.com/bilalbash/wiki/wiki/01-OS-and-command-line-familiarity) 
-this section will cover the following information:
+## 1. OS and command line familiarity
+<details>
+  <summary>Click to expand!</summary>
 
-* [01.01 learn typing](https://github.com/bilalbash/wiki/wiki/01.01-learn-typing)
+  ###
+  * [1.1 learn typing](https://github.com/bilalbash/wiki/wiki/01.01-learn-typing)
+  * [1.2 command line interface](https://github.com/bilalbash/wiki/wiki/01.02-command-line-interface)
+  * 1.3 git
+  * 1.4 general information
+  * [1.5 software licenses](https://github.com/bilalbash/wiki/wiki/01.05-software-licenses)
+  * [1.6 mas OS](https://github.com/bilalbash/wiki/wiki/01.06-mas-OS)
+  * 1.7 linux OS
+  * 1.8 VSCode
+</details>
 
-* [01.02 command line interface](https://github.com/bilalbash/wiki/wiki/01.02-command-line-interface)
 
-* 01.03 git
+## 2. Programming level 1
+<details>
+  <summary>Click to expand!</summary>
 
-* 01.04 general information
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
 
-* [01.05 software licenses](https://github.com/bilalbash/wiki/wiki/01.05-software-licenses)
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
 
-* [01.06 mas OS](https://github.com/bilalbash/wiki/wiki/01.06-mas-OS)
+## 3. Programming level 2
+<details>
+  <summary>Click to expand!</summary>
 
-* 01.07 linux OS
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
 
-* 01.08 VSCode
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
 
-2) [Programming 1](https://github.com/bilalbash/wiki/wiki/02-Programming-1)
+## 4. Frameworks
+<details>
+  <summary>Click to expand!</summary>
 
-3) Programming level 2
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
 
-4) Frameworks
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
 
-5) Third- party integrations
+## 5. Third- party integrations
+<details>
+  <summary>Click to expand!</summary>
 
-6) Deployment
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
 
-7) Performance enhancements
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
 
-8) Security and services
+## 6. Deployment
+<details>
+  <summary>Click to expand!</summary>
+
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
+
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
+
+## 7. Performance enhancements
+<details>
+  <summary>Click to expand!</summary>
+
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
+
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
+
+## 8. Security and services
+<details>
+  <summary>Click to expand!</summary>
+
+  ###
+  * test 1
+  * <details>
+      <summary>sub</summary>
+
+      * test 1
+      * test 2
+        * sub 1
+        * sub 2
+    </details>
+  * test 3
+</details>
