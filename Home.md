@@ -10,7 +10,7 @@
   * 1.3 git
   * 1.4 general information
   * [1.5 software licenses](https://github.com/bilalbash/wiki/wiki/01.05-software-licenses)
-  * [1.6 mas OS](https://github.com/bilalbash/wiki/wiki/01.06-mas-OS)
+  * [1.6 mas OS](https://github.com/bilalbash/wiki/wiki/1.6-mas-OS)
   * 1.7 linux OS
   * 1.8 VSCode
 </details>
