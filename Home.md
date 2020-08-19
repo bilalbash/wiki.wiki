@@ -5,14 +5,14 @@
   <summary>Click to expand!</summary>
 
   ###
-  * [1.1 learn typing](https://github.com/bilalbash/wiki/wiki/1.1-learn-typing)
-  * [1.2 command line interface](https://github.com/bilalbash/wiki/wiki/01.02-command-line-interface)
-  * 1.3 git
-  * 1.4 general information
-  * [1.5 software licenses](https://github.com/bilalbash/wiki/wiki/01.05-software-licenses)
-  * [1.6 mas OS](https://github.com/bilalbash/wiki/wiki/1.6-mas-OS)
-  * 1.7 linux OS
-  * 1.8 VSCode
+  * [1.1 Learn Typing](https://github.com/bilalbash/wiki/wiki/1.1-Learn-Typing)
+  * [1.2 Command Line Interface CLI](https://github.com/bilalbash/wiki/wiki/1.2-Command-Line-Interface-CLI)
+  * [1.3 Git](https://github.com/bilalbash/wiki/wiki/1.3-Git)
+  * [1.4 General Information](https://github.com/bilalbash/wiki/wiki/1.4-General-Information)
+  * [1.5 Software Licenses](https://github.com/bilalbash/wiki/wiki/1.5-Software-Licenses)
+  * [1.6 macOS](https://github.com/bilalbash/wiki/wiki/1.6-macOS)
+  * [1.7 Linux OS](https://github.com/bilalbash/wiki/wiki/1.7-Linux-OS)
+  * [1.8 VSCode](https://github.com/bilalbash/wiki/wiki/1.8-VSCode)
 </details>
 
 
@@ -21,7 +21,7 @@
   <summary>Click to expand!</summary>
 
   ### this will cover the following languages:
-  * 2.1 ruby
+  * [2.1 Ruby](https://github.com/bilalbash/wiki/wiki/2.1-Ruby)
   * 2.2 javascript
   * 2.3 html
   * 2.4 css
