@@ -23,8 +23,8 @@
   **this will cover the following languages:**
   * [2.1 Ruby](https://github.com/bilalbash/wiki/wiki/2.1-Ruby)
   * [2.2 JavaScript](https://github.com/bilalbash/wiki/wiki/2.2-JavaScript)
-  * 2.3 html
-  * 2.4 css
+  * [2.3 HTML](https://github.com/bilalbash/wiki/wiki/2.3-HTML)
+  * [2.4 CSS](https://github.com/bilalbash/wiki/wiki/2.4-CSS)
   * [2.5 elixir](https://github.com/bilalbash/wiki/wiki/2.5-Elixir)
   <!-- * <details>
       <summary>sub</summary>
