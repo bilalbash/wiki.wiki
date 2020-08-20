@@ -21,11 +21,11 @@
   <summary>Click to expand!</summary>
 
   **this will cover the following languages:**
-  * [2.1 Ruby](https://github.com/bilalbash/wiki/wiki/tier-2/2.1-Ruby)
-  * 2.2 javascript
+  * [2.1 Ruby](https://github.com/bilalbash/wiki/wiki/2.1-Ruby)
+  * [2.2 JavaScript](https://github.com/bilalbash/wiki/wiki/2.2-JavaScript)
   * 2.3 html
   * 2.4 css
-  * [2.5 elixir](https://github.com/bilalbash/wiki/wiki/tier-2/2.5-Elixir)
+  * [2.5 elixir](https://github.com/bilalbash/wiki/wiki/2.5-Elixir)
   <!-- * <details>
       <summary>sub</summary>
 
@@ -37,7 +37,7 @@
   * test 3 -->
 </details>
 
-## 3. Programming level 2
+### 3. Programming level 2
 <details>
   <summary>Click to expand!</summary>
 
@@ -54,7 +54,7 @@
   * test 3
 </details>
 
-## 4. Frameworks
+### 4. Frameworks
 <details>
   <summary>Click to expand!</summary>
 
@@ -71,7 +71,7 @@
   * test 3
 </details>
 
-## 5. Third- party integrations
+### 5. Third- party integrations
 <details>
   <summary>Click to expand!</summary>
 
@@ -88,7 +88,7 @@
   * test 3
 </details>
 
-## 6. Deployment
+### 6. Deployment
 <details>
   <summary>Click to expand!</summary>
 
@@ -105,7 +105,7 @@
   * test 3
 </details>
 
-## 7. Performance enhancements
+### 7. Performance enhancements
 <details>
   <summary>Click to expand!</summary>
 
@@ -122,7 +122,7 @@
   * test 3
 </details>
 
-## 8. Security and services
+### 8. Security and services
 <details>
   <summary>Click to expand!</summary>
 
