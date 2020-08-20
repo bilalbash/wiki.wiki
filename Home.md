@@ -1,6 +1,6 @@
 8 Tiers/layers of developing web applications:
 
-## 1. OS and command line familiarity
+### 1. OS and command line familiarity
 <details>
   <summary>Click to expand!</summary>
 
@@ -16,17 +16,17 @@
 </details>
 
 
-## 2. Programming level 1
+### 2. Programming level 1
 <details>
   <summary>Click to expand!</summary>
 
-  ### this will cover the following languages:
-  * [2.1 Ruby](https://github.com/bilalbash/wiki/wiki/2.1-Ruby)
+  **this will cover the following languages:**
+  * [2.1 Ruby](https://github.com/bilalbash/wiki/wiki/tier-2/2.1-Ruby)
   * 2.2 javascript
   * 2.3 html
   * 2.4 css
-  * 2.5 elixir
-  * <details>
+  * [2.5 elixir](https://github.com/bilalbash/wiki/wiki/tier-2/2.5-Elixir)
+  <!-- * <details>
       <summary>sub</summary>
 
       * test 1
@@ -34,7 +34,7 @@
         * sub 1
         * sub 2
     </details>
-  * test 3
+  * test 3 -->
 </details>
 
 ## 3. Programming level 2
