@@ -1,0 +1,63 @@
+
+We have created 6 tiers of production level web application development tutorials.
+
+
+	Beginner level 3 tiers of training:
+
+	1. Pre-programming tutorial: (WIKI) (TIER 1)
+		a. Ubuntu - MAC OSX 
+		b. Terminal commands
+		c. Git - github - bitbucket
+	
+	2. Programming tutorial: (WIKI) (TIER 2)
+		a. Databases
+			i. Nosql databases
+			ii. sql databases
+		b. Programming
+			i. Data structures
+			ii. OOP
+			iii. algorithm
+			iv. Programming in ruby and python
+			v. Meta programming in ruby
+		c. Problem solving
+			i. Problem understanding
+			ii. Requirement understanding
+			iii. Exercises to improve problem solving skills
+
+	3. Production level software architecture in rails: (WIKI) (TIER 3)
+		a. Rails learning as an MVC
+		b. Api learning
+			i. Developing api in rails
+			ii. Using third person services and apis in rails application
+		c. Converting rails app to android or iOS
+		d. Rails architectures
+		e. Email services in rails
+		f. Chat services in rails 
+		g. Call services in rails 
+		h. Search services in rails
+		i. Payment services in rails
+		j. Microservices in rails
+		k. Frontend JavaScript in rails app
+
+
+	Professional level 3 tiers of training:
+
+	4. Rails deployments: (WIKI) (TIER 4)
+		a. AWS deployment
+		b. Heroku deployment
+		c. Docker
+		d. Localhost and the use of ngrok
+
+	5. Rails performance: (WIKI) (TIER 5)
+		a. Cache
+		b. Databases changes to improve performance
+		c. View improvements
+		d. Code refactoring for performance
+		e. Can microservices improve rails app performance?
+
+	6. Rails app security features and how to add further security measures: (WIKI) (TIER 6)
+		a. Rails security features
+		b. How to further secure rails app
+		c. How to avoid DOS attack in rails
+		d. How to avoid man in a middle attack
+		e. How to avoid misuse and misconduct in rails app

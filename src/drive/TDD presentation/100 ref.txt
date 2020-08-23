@@ -1,0 +1,3 @@
+https://github.com/RailsApps/rails-composer
+http://www.railscomposer.com/
+https://github.com/guard/guard

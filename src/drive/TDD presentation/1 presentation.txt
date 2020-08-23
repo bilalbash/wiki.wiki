@@ -1,0 +1,44 @@
+talk
+
+TDD -> rspec
+BDD -> rspec with cucumber
+
+
+(1) Philosophy of TDD:
+- handle all possible cases before testing code in action.
+- perspective of a QA
+- removing the cost of testing from your project. (only higher level of testing still may be required)
+- Given, When, Then, the BDD triad
+
+(2) Install rspec:
+there are 2 ways to install rspec. one is automated and the other is not.
+
+I) AUTOMATED WAY 1:
+lets, start with automated process of using rspec in rails projects:
+
+create test app:
+- for rbenv install readline as:
+  RUBY_CONFIGURE_OPTS=--with-readline-dir=`brew --prefix readline` rbenv install 2.5.0
+- rails new myapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb
+
+fixing test cases:
+ref: 2 initial changes in generated code.txt
+
+generate test cases with scaffold command:
+bundle exec rails g scaffold web_account name email:string username:string password:string --stylesheets=false --test-framework=rspec
+
+change 1:
+in application.rb
+config.generators do |g|
+  g.test_framework :rspec,
+    fixtures: true,
+    view_specs: false,
+    helper_specs: false,
+    routing_specs: true,
+    controller_specs: true,
+    request_specs: true
+  g.fixture_replacement :factory_bot, dir: "spec/factories"
+end
+
+II) WAY 2:
+in progress

@@ -1,0 +1,54 @@
+
+
+
+<DT><H3 FOLDED>TIER 5 : Deployments</H3>
+<DL><p>
+        <DT><H3 FOLDED>ngrok</H3>
+        <DL><p>
+                <DT><A HREF="https://dashboard.ngrok.com/get-started/setup">Setup - ngrok</A>
+        </DL><p>
+        <DT><H3 FOLDED>raspberry pi deployment</H3>
+        <DL><p>
+                <DT><A HREF="https://www.youtube.com/results?search_query=deploy+to+raspberry+pi+">results?search_query=deploy+to+raspberry+pi+</A>
+                <DT><A HREF="https://www.youtube.com/results?search_query=what+is+raspberry+pi&sp=EgIIBQ%253D%253D">results?search_query=what+is+raspberry+pi&amp;sp=EgIIBQ%253D%253D</A>
+                <DT><A HREF="https://www.youtube.com/watch?v=XvlkYL1dGbw">watch?v=XvlkYL1dGbw</A>
+        </DL><p>
+
+
+
+TIER 6 : Performance
+    <DL>
+        <A HREF="https://www.youtube.com/watch?v=783ccP__No8">graph QL</A>
+    </DL>
+
+
+TIER 7 : Security &amp;&amp; Support
+    <H3 FOLDED>All TIERS WIKI</H3>
+    <DL>
+        <A HREF="https://github.com/bilalbash/wiki-nodejs/wiki/Tier-1:-pre-requisites-of-working-with-NodeJS">Tier 1: pre requisites of working with NodeJS · bilalbash/wiki-nodejs Wiki · GitHub</A>
+        <A HREF="https://github.com/bilalbash/wiki-nodejs">GitHub - bilalbash/wiki-nodejs: making a wiki for node js help</A>
+    </DL>
+                      
+
+
+MY TASK: make app now fast
+    <DL>
+        <H3 FOLDED>node + socket io + webRTC DONE</H3>
+            <A HREF="https://www.youtube.com/watch?v=DvlyzDZDEq4">watch?v=DvlyzDZDEq4</A>
+        
+        <H3 FOLDED>node + socket io + webrtc + node NO NEED TO MAKE</H3>
+            <A HREF="https://github.com/Basscord/webrtc-video-broadcast">webrtc-video-broadcast</A>
+            <A HREF="https://github.com/Basscord/video-chat">video-chat</A>
+        
+        <H3 FOLDED>to do app vuejs DONE</H3>
+            <A HREF="https://www.youtube.com/results?search_query=vuejs+local+storage+">vue js + localstorage ALREADY DONE</A>
+            <A HREF="https://www.youtube.com/watch?v=72Gc3PlUQmY">vue js -&gt; localstorage</A>
+        
+        <H3 FOLDED>simple peer + node + WebRTC call DONE</H3>
+            <A HREF="https://github.com/shama/letswritecode/tree/master/p2p-video-chat-webrtc">p2p-video-chat-webrtc</A>
+            <A HREF="https://www.youtube.com/watch?v=ieBtXwHvoNk">watch?v=ieBtXwHvoNk</A>
+        
+        <A HREF="https://www.youtube.com/watch?v=TBZwkWznhZs">rails api + vue frontend app</A>
+        <A HREF="https://www.youtube.com/watch?v=nCvwHFlI7-4&list=PLm8ctt9NhMNVPlcMkj1xl-OfBLrk5XgpY&index=1">vue + rails -&gt; trello clone</A>
+        <A HREF="https://www.youtube.com/results?search_query=vue+3+rails+6">vue 3 + rails 3</A>
+    </DL>

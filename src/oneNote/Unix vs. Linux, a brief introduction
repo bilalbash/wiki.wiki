@@ -1,0 +1,942 @@
+Linux history
+Intro.
+Info.
+
+
+What is linux?
+Linux you know it's an operating system in fact it's the kernel that's used at the heart of the Android operating system it also runs on a wide range of devices including desktops and laptops it's at the heart of Chrome OS you can get it on servers it even runs on the Raspberry Pi now.
+
+unix as compare to linux! 
+you may have also heard of Unix and of course they sound similar Linux and UNIX and you may wondering are they the same thing are they compatible are they completely different so if you want to know what is the difference between UNIX and Linux please let me explain 
+
+to understand the difference between these two operating systems we need to know a bit about the history of how we got to where we are today so let's start 
+
+history of Unix
+so UNIX was invented by two men that is Ken Thompson and Dennis Ritchie now you may have heard those two names before Dennis Ritchie of course is famous for inventing the C programming language and if you have a copy of the C programming language the book by Brian Kernighan and Dennis Ritchie Kernighan and it's often called the K R version of the C language and then there is Ken Thompson and he is very famous for notonly inventing lit UNIX but he also invented the utf-8 character encoding that we use all the time today and he is the co-inventor of google's go language. so here we're dealing with kind of legends in computing 
+
+
+so in the late 1960s early 1970s Ritchie and Thompson along with people like Kernighan were working on an operating system called multics (multiplex information computer services) that was an operating system that was designed to run multiple programs at the same time.
+
+now the team got frustrated with the direction and the scope of the project and so in their spare time Thompson and Ritchie started working on an alternative now at the beginning this alternative only could run one program at a time so rather being called multics it kind of got nicknamed as Unics (uniplexed information and computing service) where you can see what happened from here that the spelling was changed from cs to x at the end over time and no one can remember why not even Kernighan not Richie Thompson but over time that got changed hence the UNIX operating system was born now it was written first of all in the early 1970s and by 1972 the C programming language which Kernighan Richie were developing had become sufficiently mature that they able to rewrite the operating system in just C. 
+
+now interesting is at the time AT&T were forbidden from entering into the computer market due to some previous legal problems they had with monopolies and so therefore all AT&T could do was license the source code for this new operating system and that's exactly what they did and it started being used in various universities around the country and one of the universities where the new operating system arrived was at the University of California in Berkeley now over time AT&T actually separated itself from Bell Labs and it was able now to enter into the computer market so by the early 80s it had actually started to sell a commercial version of its UNIX operating system and this commonly became known as system 5 and there's a whole reason for that to do with different versions that came before it but it was called system 5.
+
+now at the same time the people at Berkeley were also continuing to develop the UNIX sources that they got way back when AT&T were licensing the sources and this led to a flavor of units called the BSD version because it's from the Berkeley software distribution and so by the mid 80s you've now got two versions of UNIX running you've got system 5 from 80 itself and you've got BSD from California now from these 2 branches various important and well-known versions of UNIX were spawned for example hp-ux and Solaris come from the system 5 kind of inheritance and operating systems like ultrix which was from DEC (Digital Equipment Corporation) came from the bsd line .
+
+now of course over time the various different things that were being developed in these top operating systems were cross ported. the most important one was that networking first of all came to the BSD distribution and eventually that made its way over into system 5 of course all this source code is still under the source code license that came from A&AT when they originally sold it to the various universities so over time the BSD virtual started to replace the files that came from AT&T with their own version so it became separated from the system 5 version. eventually in the university of california decided to release publicly the source code for its version of the operating system and it said it was free from all AT&T files of course there was a lawsuit that went out in the early 90s between university of california vs. AT&T and ultimately the lawsuit was dropped and what came out of that protest was a version called bsd 4.4 light which is meant to be a version of unix which has no source files that recently came from AT&T now this version of bsd then went on to create what we have today, which is free bsd, and various other operating systems including in part mac OS which we'll talk about in a moment .
+
+now the overview of all this is that 2 important things happened:
+	1) is that we now have a defined UNIX philosophy so the idea of you write one program and it does one thing really well the idea that a program it's output could become the input to another program which is the idea of pipes the idea of how you compile programs and how the command line works this has all been defined because of system 5 and because of BSD and 
+	2) the other thing that happened is that they wanted compatibility between the versions so there started to be published a range of standards the most popular one being POSIX which actually says that if your program is to compile on this operating system it has to have these api's that have these particular functions so you've got the POSIX specification which redefined what UNIX does from a programming point of view.
+
+
+
+now while all this was going on there are several other things that were happening in parallel that we need to know about one is the start of the new 
+foundation GNU standing for good
+
+news not Unix  and that was started by
+
+Richard Stallman
+06:23
+and he is responsible for the ideas of
+06:25
+free software not free is in no cost but
+06:29
+free is in freedom that we have today
+06:31
+and also he was responsible for making
+06:33
+sure there was the GNU C compiler the GNU
+06:37
+C runtime library and lots of other tools that were used to able to  build a free version of UNIX 
+
+without relying on the BSD files or
+
+relying on the AT&T files and also it's
+
+worth mention there was another operating system called MINIX which was
+
+written by Andrew Tannenbaum and he was
+
+using this as an educational tool to
+
+teach students the fundamentals of
+
+operating system design so you've got system 5, BSD which has been released Publicly, you've got MINIX and you've got the GNU tools.
+
+so in Finland in the early 1990s there was a student at university called
+07:14
+Linus Torvalds and he had used MINIX and
+07:17
+he knew about Unix and he wanted to
+07:20
+overcome the deficiencies that he
+07:23
+saw him minix and write his own operating
+07:25
+system and he did that and published it
+07:28
+announce it to the world now there's a
+07:30
+key couple of things about this
+07:32
+announcement first of all it ran on PCs
+07:34
+that's 386 pcs so we're not dealing with
+07:37
+mainframes not dealing with
+07:38
+supercomputers we're dealing with
+07:40
+something that maybe students can have
+07:42
+in their house and that actually made it
+07:44
+accessible to many people who are
+07:46
+interested in doing OS development the
+07:49
+other thing to note is of course we've
+07:50
+got all the tools that came from the
+07:51
+GNU projects -> you've got the compiler
+07:53
+and the shell and all the things you
+07:55
+need that came over from GNU and they
+07:57
+were being able to be used by Linus 
+07:59
+to actually create the Linux kernel and
+08:02
+also at the time that he actually
+08:04
+published his announcement the Linux
+08:07
+kernel was completely free of all MINIX
+08:09
+code of course when Linux was developed
+08:11
+it was developed using the same
+08:13
+philosophy and the same model as the
+08:15
+UNIX philosophy and the UNIX programming
+08:18
+environment that came out of system 5
+08:20
+and BSD and quickly it gained support it
+08:25
+gained a lot of interest and really
+08:27
+started to take off what in 1992 the X
+08:29
+windowing system was ported over to the
+08:31
+Linux kernel which means you could now
+08:33
+have a desktop with Windows you'd open
+08:35
+up multiple terminals and people really
+08:37
+started to use it and that's when I got
+08:39
+on board I first used Linux when it was
+08:41
+about version 0.98 I think we downloaded
+08:44
+it at university we started using it on
+08:46
+our pc's
+08:47
+At home to see what we could do
+08:49
+with it and one other key thing is
+08:50
+before we got to version 1 of Linux it
+08:53
+had started using the GPL that's the gnu
+08:56
+public license that came with the
+08:58
+free software philosophy from the gnu
+09:01
+foundation so now you have this open
+09:03
+source free software that everybody is
+09:05
+able to contribute to and now you wind
+09:08
+fast forward to today and we can see
+09:10
+that Linux is absolutely everywhere 
+
+
+So
+09:13
+the popularity of Linux is undisputed it
+09:16
+runs at the heart of the Android
+09:17
+operating since that means literally
+09:18
+there are millions of people every day
+09:20
+who are using Linux you've got it on
+09:23
+Servers. 60% of those web servers on the
+09:27
+internet are using Linux and of course
+09:29
+you've got it in things like Chrome OS
+09:30
+and so on 
+
+but to that in Linux isn't a
+09:33
+version of Unix it's a clone of Unix
+09:37
+or today they like to call it unix-like
+09:39
+because UNIX was actually a product sold
+09:41
+by AT&T through its system five branch
+09:44
+and it was an operating system developed
+09:47
+from Berkeley University so Linux is
+09:49
+doesn't use that source code but it uses
+09:51
+that philosophy it's a clone it's
+09:53
+unix-like so where are we today well
+09:56
+obviously Linux is still used in many
+09:58
+many places and those BSD source
+10:01
+codes kind of morphed into FreeBSD which
+10:04
+you can download install on a PC even
+10:06
+today and through various different kind
+10:09
+of merges and workings you'll find part
+10:12
+of it even actually in Mac OS through
+10:15
+next step and then down into the new
+10:18
+version of Mac OS which Steve Jobs
+10:21
+kicked off once he returned to the
+10:23
+company so in that end actually you'll
+10:25
+find that the most popular version of
+10:27
+UNIX used today is actually Mac OS s
+
+O
+10:32
+before I made this video I had a quick
+10:34
+search with the whole Linux development
+10:36
+tree and you can still find references
+10:39
+back to Unix in the tree in two
+10:41
+particular cases one is in some files it
+10:43
+will mention that the file originally
+10:45
+came from Unix
+10:46
+and however it's now been rewritten and
+10:48
+changed to be completely open-source
+10:50
+code and in second place there are many
+10:52
+many interfaces many many ways that
+10:55
+things work the philosophy of Unix that
+10:57
+you still find in Linux and so therefore
+10:59
+there are various labels and various
+11:01
+things are tagged as unix because
+11:03
+actually that was the way that unix
+11:04
+did it and so that's the way that Linux
+11:07
+does it 
+
+
+now I wanted to see how well
+11:09
+this has stood up to history so I found
+11:12
+some source code to ultrix 4.3 which is
+11:15
+a version of the bsd unix that Dec
+11:18
+released in the mid-80s and I took one
+11:21
+of the files in there in this particular
+11:23
+one it was backgammon a terminal
+11:25
+version of backgammon and then I copy
+11:27
+the source file over onto my Raspberry
+11:29
+Pi and then I tried compiling it to see
+11:32
+what it would work now there were some
+11:33
+differences in how the C compiler work
+11:35
+today it took me about five minutes to
+11:37
+fix those and then voila I had a version
+11:40
+of backgammon running on my Raspberry Pi
+11:42
+from an original version of the source
+11:45
+code that was released thirty years ago and it still
+11:49
+works because Linux is a UNIX clone and
+11:53
+the UNIX we had then and the Linux
+11:55
+that we have now they are very very
+11:57
+highly compatible of course that's source
+11:59
+code compatible, binary compatibility is
+12:01
+a whole different story. there are some
+12:03
+binary compatibility layers between
+12:05
+various versions of Linux and FreeBSD
+12:07
+and so on but let's not worry about that
+12:09
+
+
+now just to clarify a couple things at
+12:11
+the end you know of course a Linux
+12:12
+distributions are we talking like you
+12:13
+know red hat or fedora or ubuntu or 1/2 or arch or
+12:18
+whatever your favorite version linix
+12:20
+distribution is includes much more than
+12:22
+just its kernel of course you've
+12:24
+got a whole bunch of tools like you know
+12:25
+the KDE desktop and the gnome desktop
+12:27
+and things like libera office and Chrome
+12:30
+and Firefox and all these things that
+12:32
+are included and that's absolutely fine
+12:34
+and at the heart of it is the Linux
+12:36
+kernel and FreeBSD is the same if you
+12:38
+get a freebsd distribution it comes with
+12:41
+the freebsd kernel which is based on the
+12:43
+source code that was released by bsd 4.4
+12:46
+light but then on top of that you've got
+12:48
+the desktop and applications like
+12:50
+firefox or so on that are actually part
+12:51
+of the greater ecosystem of free
+12:53
+Software.
+
+ okay so in summary unix is
+12:57
+actually a product that was sold by AT&T
+12:59
+as a commercial product its source code
+13:02
+was licensed in the early days which
+13:03
+means eventually we had some of the
+13:05
+source code out in the public and that
+13:07
+was used for operating systems like
+13:09
+freebsd and to some extent
+13:11
+like Mac OS which we have today. Linux
+13:15
+was written using MINIX as a way of
+13:17
+writing a UNIX clone or a unix-like
+13:20
+operating system and today it doesn't
+13:22
+share any files with the original
+13:24
+versions of UNIX from back in the 70s
+13:27
+and 80s and ultimately free software has
+13:30
+won the day here because of course Linux
+13:32
+is so popular not only on servers but
+13:34
+also on smartphones 
+
+
+
+
+
+
+question Mac or Linux because who wants
+00:07
+to use Windows so instead of just
+00:22
+showing you guys a bunch of you know
+00:24
+screenshots at Mac OS and Linux you guys
+00:28
+know it both look like so we're gonna I
+00:30
+want to just break it down a brief
+00:33
+history of both what they are and what
+00:35
+they're not is there's a lot of
+00:36
+misconceptions on the market of what
+00:39
+each is and it's really important to
+00:41
+know the differences between them and
+00:43
+really figure out which one's right for
+00:46
+you because depending on who you are the
+00:49
+type of user you are one or the other
+00:52
+might be better for you so I'm gonna
+00:55
+break that down and explain why you
+00:57
+should choose one over the other so
+01:01
+let's start out with Linux where it came
+01:03
+from
+01:03
+first off it is not a fork of Unix it
+01:07
+uses absolutely zero UNIX code however
+01:12
+it does spawn from another project GNU
+01:16
+and MINIX so GNU was actually headed by
+01:21
+Richard Stallman you've probably heard
+01:23
+that name he's a very big advocate for
+01:25
+free and open software and he made GNU
+01:29
+which is GNU is not Unix
+01:34
+that's what GNU stands for if you ever
+01:36
+wondered but he basically collaborated
+01:38
+with Leena's Torvalds kind of like the
+01:40
+grandfather of Linux and Andrew
+01:43
+Tenenbaum which at the time I was think
+01:46
+was using a project called MINIX and
+01:48
+that collaboration grew into Linux in
+01:52
+1991 and this is really important
+01:55
+because this is when kind of all these
+01:56
+groups came together and collaborate it
+01:58
+and created Linux and just pioneered the
+02:02
+field and made this free and open
+02:05
+software that is just wonderful and
+02:06
+that's everywhere today and that is the
+02:08
+original origin basically of Linux as
+02:12
+far a brief overview of mash
+02:14
+and how it came to be the original
+02:16
+versions of Mac OS one through nine came
+02:20
+from the early 80s to 90s I believe it
+02:23
+was based on like a Xerox and they
+02:24
+continued to develop it
+02:26
+but overall that was I never liked it
+02:29
+and very few people adopted it really
+02:33
+Mac didn't see widespread adoption at
+02:37
+least see a big amount of success until
+02:40
+OSX or Mac 10 came about and this was in
+02:44
+2001 and it was UNIX based a very big
+02:48
+splinter from or basically a complete
+02:50
+rewrite of all the code but as you know
+02:54
+if you're followed the original origins
+02:57
+of Apple they didn't write OSX either so
+03:01
+it was really interesting to see how Mac
+03:04
+and Apple really didn't create too much
+03:06
+as far as their desktop operating
+03:09
+systems most of it they bought out a
+03:11
+company or they bought a certain product
+03:13
+like it was and they basically
+03:15
+transformed it and rebranded it and
+03:18
+streamlined it into the Mac Apple
+03:20
+product
+03:21
+so the original Macs like I said if
+03:24
+you're really interested in that I
+03:25
+recommend like job silicon's of pirate
+03:27
+you know pirates of Silicon Valley and
+03:29
+those other movies out there to really
+03:31
+explain how it came to be but what we
+03:34
+really care about is where'd Mac 10 or
+03:37
+Mac OSX come from and it came from Unix
+03:40
+it actually went UNIX to BSD and then
+03:44
+from BSD into a company called next step
+03:47
+and next step was actually bought out by
+03:51
+Apple in the late 90s when this happened
+03:54
+Apple took next steps product which was
+03:57
+a UNIX bsd based system and redesigned
+04:02
+it rebranded it and streamlined it into
+04:04
+what we know today as OSX however with
+04:08
+any desktop operating system they mainly
+04:12
+made it very proprietary to where it
+04:14
+only worked on certain specs of
+04:17
+computers mainly power pcs in the early
+04:20
+2000s which really limited it down and
+04:23
+that's why you'd go to an Apple store
+04:24
+everything was in their ecosystem it was
+04:27
+this walled garden
+04:28
+and this was the birth of OS X for Mac
+04:32
+and how it came to be let's talk about
+04:37
+who uses Linux who should choose Linux
+04:41
+out of you know all the people out there
+04:42
+Linux is free for one so if your budget
+04:45
+conscious and you just have some old
+04:47
+hardware laying around Linux is probably
+04:50
+what you're gonna end up using because
+04:51
+it's gonna work no matter what
+04:52
+so great it is awesome for gaming now
+04:56
+steam has developed on it it's created
+04:59
+proton it's created a lot of things as
+05:02
+far as compatibility and that just keeps
+05:04
+getting better and better as the months
+05:06
+and years go on this year was a banner
+05:08
+year for that we're literally thousands
+05:10
+of games are now compatible that used to
+05:12
+be only on Windows so great for gaming
+05:14
+and then comes the selection and
+05:16
+customization you can make Linux look
+05:19
+however you want you can make it act
+05:21
+pretty much however you want and it has
+05:23
+a large swath of free products that you
+05:27
+can download and use so no matter what
+05:30
+it is there's always some kind of
+05:32
+product mount not always the best
+05:34
+cleanest product that I'm used to coming
+05:37
+from a Windows or coming from a Mac
+05:40
+operating system where most things are
+05:42
+really polished on Linux sometimes you
+05:44
+get a little bit of a rougher edges on
+05:46
+some of these software's but overall
+05:49
+that is who would pick Linux and I am
+05:52
+squarely in this camp and you're about
+05:55
+to see why I'm gonna explain who uses a
+05:57
+Mac why you use a Mac and if you do fit
+06:01
+into this category what you should be
+06:04
+doing instead of going to Best Buy and
+06:07
+then plopping
+06:08
+2,000 dollars down on a new MacBook
+06:11
+that's just silly I don't think anybody
+06:14
+should be doing that in this day and age
+06:16
+so let's go over Mac Mac is not
+06:20
+expensive that's the common
+06:22
+misconception it's thirty dollars that's
+06:25
+how much the operating system cost
+06:26
+that's a far cry from Windows asking
+06:28
+price of a hundred or two hundred
+06:29
+dollars so Mac is not expensive it has a
+06:33
+whole bunch of Suites of software that
+06:36
+just Linux doesn't have the two main
+06:39
+ones that people care about are the
+06:41
+apples
+06:41
+like GarageBand and Final Cut Pro and
+06:45
+some other ones and then also Adobe
+06:48
+products and Microsoft Office that's
+06:50
+really important because those packages
+06:53
+I just explained you typically 90
+06:58
+percent of Mac users are gonna be using
+07:00
+Mac for so really important if you
+07:04
+definitely fit in there and go you know
+07:05
+what I just can't go without it Dobby
+07:07
+Mac is a viable alternative so it also
+07:13
+has a lot cleaner and polished products
+07:16
+which I kind of touched on when I said
+07:19
+Linux has a whole bunch of different
+07:21
+products most products on Linux are free
+07:24
+so you can pretty much find anything out
+07:27
+there in any kind of field or utility in
+07:30
+you pretty much gonna find a freeware
+07:32
+version on Linux
+07:34
+now I'm Mac I don't even think they have
+07:36
+freeware like it's just like a dirty
+07:38
+word in that environment you go on that
+07:41
+App Store you're gonna be lucky if you
+07:43
+find software at 20 or 30 bucks most of
+07:46
+it's like 60 dollars up so it's
+07:48
+definitely catered to those with big
+07:52
+wallets and you're gonna spend a lot of
+07:54
+money if you go the Mac route mainly
+07:57
+just on software so very very important
+08:00
+to know and it's a very much a walled
+08:03
+garden to where you can only play in a
+08:06
+certain sandbox
+08:07
+it can only be customized so much it
+08:10
+looks basically how a Mac looks and
+08:13
+that's a very it's a design decision
+08:16
+from Apple and I totally agree with it
+08:19
+and it's very appealing that's why you
+08:21
+see a lot of like hipsters and coffee
+08:22
+shops hey they got their MacBook with
+08:24
+the glowy sign it's it's a status symbol
+08:27
+forum and it Apple has done a fantastic
+08:30
+job with that
+08:31
+I mean honestly that doesn't appeal to
+08:33
+me because I don't really care about my
+08:36
+look I don't really care about how my
+08:38
+computer looks I just wanted to work I
+08:40
+wanted to do what I wanted to do but
+08:42
+apples all work pretty much the same way
+08:44
+and they have and one big thing I
+08:49
+started this off with is hey don't go
+08:52
+buy a MacBook Pro and what I mean by
+08:54
+that is
+08:55
+hackintosh is now a thing somebody kind
+08:57
+of brought it up in one of the comments
+08:59
+and I totally advocate that do it I'll
+09:02
+leave a link below to a website I think
+09:05
+it's Tony OSX
+09:06
+and he's been doing this for over a
+09:09
+decade I've used and contributed to his
+09:11
+site back in the day when I got
+09:13
+certified I think it was on Tiger so it
+09:15
+was 10.4 and that's when OS X kind of
+09:19
+got unlocked and moved from PowerPC only
+09:24
+territory into the x86 architecture that
+09:28
+we know today that uses Intel chips that
+09:30
+is shared amongst Windows and Linux so
+09:33
+you can very much you know if you have
+09:36
+the right hardware it's still a little
+09:38
+specific in touchi there's only certain
+09:40
+Wi-Fi cards that work there's only
+09:42
+certain processors that work and it has
+09:44
+to be Intel based and there's graphics
+09:49
+cards wise I think it's basically a
+09:50
+stickler and you can only use in in
+09:52
+Nvidia I haven't tried any of the AMD
+09:55
+cards or any of that it's like I said I
+09:56
+haven't been really part of that
+09:58
+hackintosh community for quite a while
+09:59
+now but you can do it just make sure you
+10:03
+buy the proper hardware one you're gonna
+10:05
+save a bundle of money $500 will
+10:08
+literally work better than a $2,000
+10:11
+computer out there so if you're gonna go
+10:13
+build a Mac Mac OS X you know you know
+10:16
+PowerPC or whatever they call it now
+10:19
+just build your own use a credit
+10:22
+hardware and then install OS X yourself
+10:25
+because wow
+10:27
+you will save tons of money and it will
+10:29
+work fantastic and like I said I'll
+10:32
+leave that below in the comments and you
+10:34
+guys can kind of scour and go through
+10:36
+that if you're gonna go the Mac approach
+10:39
+however I'm a big Linux advocate I like
+10:42
+the free I like the constant updates and
+10:46
+I just hate walled gardens when you wall
+10:48
+me off from something and I can only use
+10:50
+a product a certain way I don't like
+10:53
+that I don't like it at all so Mac isn't
+10:56
+for me personally if someone asked me
+10:59
+what should I choose I'm going to say
+11:00
+hey Linux and lest this fits you better
+11:04
+but that's completely up to you and
+11:07
+today I just kind of want to
+11:08
+educate people and say hey these are
+11:10
+where these operating systems come from
+11:13
+this is what they're about you should
+11:15
+choose one or the other depending on
+11:17
+your needs
+11:21
+thanks for watching my video if you have
+11:24
+any questions or comments please let me
+11:26
+know below and I'll get back to you and
+11:28
+if you liked it please hit the like
+11:30
+button and if you'd like to see more
+11:32
+tech videos please hit the subscribe
+11:34
+button and check me out on my website
+11:36
+Chris Titus com
+
+
+
+

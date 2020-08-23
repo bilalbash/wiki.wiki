@@ -1,0 +1,132 @@
+Node.js
+It allows you to build scalable network applications using JavaScript on the server side.
+
+V8 javascript runtime!
+v8 JavaScript runtime this is the same runtime that is used in your Chrome browser on your client side what note does this provides a wrapper around this engine providing additional functionality for building Network applications it's really fast why is it fast well if you looked under the covers of node and this runtime you'd find it's all written in C which obviously is very fast so 
+
+what can you build with node?
+	- Websocket server like a chat server
+	- Fast file upload client
+	- Ad server
+	- Any real time data app
+
+What is note NodeJS?
+	- A web framework
+	- Its not for beginners
+	- It is not multi threaded. It is a single thread server.
+
+Difference between blocking and non-blocking code?
+Blocking code:
+	- Read file
+	- Print content
+	- Do something else
+
+Non-blocking code:
+	- Read file
+		○ Whenever complete, print the content <- is called callback
+	- Do something else
+
+Callback syntax:
+Fs.readFile('/etc/hosts', function(err, content) {
+	Console.log(content);
+});
+
+Or second method for the same code is as follows:
+
+var callback = function(err, content) {
+	Console.log(content);
+}
+Fs.readFile('/etc/hosts', callback);
+
+
+Blocking vs. non blocking with 2 file upload as follows:
+var callback = function(err, content) {
+	Console.log(content);
+}
+Fs.readFile('/etc/hosts', callback);
+Fs.readFile('/etc/inetcfg', callback);
+
+Than both will run in parallel in non-blocking code. While without non-blocking reading file 2 with require file 1 to complete while 2 still not read out.
+
+Node.js hello world code!
+
+Hello.js
+
+Var http = require('http'); // thats how we require modules in node.js
+Http.createServer(function(request, response){ // node is registering a request event 
+// than node goes into event loop and looking for request event to occur
+// when request comes in ; it triggers request event and callback will be called than. 
+	Response.writeHead(200); // status code in header 
+	Response.write("hello world");  // response body
+	Response.end(); // close connection
+}).listen(8080); // listen on port 8080
+Console.log('listening on port 8080...')
+
+Ryan dahl who created node. Once said:
+"javascript has certain characteristics that make it very different than other dynamic languages , namely that it has not concept of thread. Its model of concurrency is completly based around events."
+
+Event queue is where all the event
+
+![node working image](https://raw.githubusercontent.com/bilalbash/wiki/master/images/image2.png)
+
+placed and than run one at a time. 
+
+
+How to activate VSCode command in terminal?
+Open VSCode
+Than goto 
+view > command palette ...
+Type:
+Command
+Than click on the following command:
+Shell command: install code command in PATH
+
+There you go after than you will be able to access "code" command in terminal.
+
+How to install node? 
+It is recommended to not to use brew to install node and rather install it via nvm.
+
+Step # 1: Goto this link:
+Install nvm using this command that you will find in this link:
+https://github.com/nvm-sh/nvm#installing-and-updating
+
+Before running the installation command complete the step # 2.
+
+Step # 2: Open terminal and run the following command:
+test -e ~/.bash_profile && echo file exists || echo file not found
+
+This command will test weather .bash_profile file exist in your system or not
+
+Do the same test for the following files as well:
+~/.bashrc  ~/.zshrc and ~/.profile
+If none exist than create one with the help of the following command:
+
+touch ~/.bash_profile
+
+Step # 3: Copy and paste the following command in terminal ; you can find this command in the link mentioned in step # 1:
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
+Press enter
+
+Step # 4: 
+Restart the terminal and run the command:
+nvm --version
+
+If it shows the version of the nvm than nvm is successfully installed:
+
+Step # 5:
+Now install node by running following command in terminal:
+nvm install node
+
+Now to use this current node version use the following nvm command
+nvm use node
+
+Now verify by running the following commands as it node is installed or not:
+Npm -v
+Node -v
+
+how to run first node hello world program?
+
+# Node pre-programming tutorials
+**Definition:**
+> Unix -> written in c language.
+> Nodejs -> Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine.

@@ -1,0 +1,37 @@
+Cards.contains?(cards, '3')
+
+Will give you "logical error" not syntax error which is very sad though. Because either 
+a language provide multiple ways to handle stuff or it stick to a single code way. But as 
+we know elixir provide multiple way so therefore, this logical error goes against the core of 
+elixir language.
+
+Phoenix
+
+Create a new app in pheonix
+
+
+Installing elixir
+
+Use the following simple masOS and aptitude way of installing asdf tool. This tool will 
+than further help to install elixir: 
+
+I use the following command in a sequence to install asdf:
+
+Open terminal and add the following command:
+
+$ git clone https://github.com/asdf-vm/asdf.git ~/.asdf
+
+Than do the following git trick to switch to the latest branch of the git:
+
+cd ~/.asdf
+git checkout "$(git describe --abbrev=0 --tags)"
+
+Than add the following lines to these files. Different files are for different systems so, 
+therefore, whatever file you find from the following list update it with these lines:
+
+Files are:
+.bash_profile
+.zshrc
+.profile
+
+https://asdf-vm.com/#/core-manage-asdf-vm

@@ -1,0 +1,21 @@
+software that matters
+
+about in Chapter 11, Writing Software That Matters, on page =, BDD is a full-stack agile methodology
+
+In Chapter 4, Automating Features with Cucumber, on page 53,
+
+ns in Chapter 3, Describing Features, on page 37, w
+
+e.g.
+
+Feature: pay bill on-line
+  In order to reduce the time I spend paying bills
+  As a bank customer with a checking account
+  I want to pay my bills on-line
+  Scenario: pay a bill
+    Given checking account with $50
+    And a payee named Acme
+    And an Acme bill for $37
+    When I pay the Acme bill
+    Then I should have $13 remaining in my checking account
+    And the payment of $37 to Acme should be listed in Recent Payments
